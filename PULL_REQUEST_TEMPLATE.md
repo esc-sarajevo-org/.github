@@ -1,4 +1,4 @@
-<![CDATA[## Description
+## Description
 
 <!-- Provide a brief description of your changes -->
 
@@ -69,4 +69,3 @@
 - [ ] Code review completed
 - [ ] Changes tested/verified
 - [ ] Documentation reviewed
-]]>

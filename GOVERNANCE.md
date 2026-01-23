@@ -1,4 +1,4 @@
-<![CDATA[# Governance
+# Governance
 
 This document describes the governance model for the STELEKS Embedded Systems Club (ESC) and its open-source projects.
 
@@ -136,4 +136,3 @@ This governance document may be updated by:
 ---
 
 *Last updated: January 2026*
-]]>

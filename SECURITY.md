@@ -1,4 +1,4 @@
-<![CDATA[# Security Policy
+# Security Policy
 
 ## Supported Versions
 
@@ -106,4 +106,3 @@ For learning more about embedded security:
 ---
 
 *This security policy was last updated in January 2026.*
-]]>

@@ -1,4 +1,4 @@
-<![CDATA[# Code of Conduct
+# Code of Conduct
 
 ## Our Pledge
 
@@ -76,4 +76,3 @@ This Code of Conduct is adapted from the [Contributor Covenant](https://www.cont
 ---
 
 *This Code of Conduct was last updated in January 2026.*
-]]>

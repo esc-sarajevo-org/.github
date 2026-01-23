@@ -1,4 +1,4 @@
-<![CDATA[name: ❓ Question
+name: ❓ Question
 description: Ask a question about a project
 title: "[Question]: "
 labels: ["question"]
@@ -47,4 +47,3 @@ body:
           required: true
         - label: I have read the SUPPORT.md file
           required: true
-]]>

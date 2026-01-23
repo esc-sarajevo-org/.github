@@ -1,4 +1,4 @@
-<![CDATA[# Contributing to ESC Projects
+# Contributing to ESC Projects
 
 Thank you for your interest in contributing to the STELEKS Embedded Systems Club! Whether you're a current ETF student, an alumni, or an external contributor - we welcome your participation.
 
@@ -190,4 +190,3 @@ Contributors are recognized through:
 **Questions?** Open an issue or reach out through our communication channels. We're happy to help!
 
 *Thank you for contributing to ESC! 🚀*
-]]>

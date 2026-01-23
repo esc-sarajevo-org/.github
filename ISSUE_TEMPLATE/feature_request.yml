@@ -1,4 +1,4 @@
-<![CDATA[name: ✨ Feature Request
+name: ✨ Feature Request
 description: Suggest a new feature or improvement
 title: "[Feature]: "
 labels: ["enhancement", "needs-triage"]
@@ -60,4 +60,3 @@ body:
       description: Would you be willing to help implement this feature?
       options:
         - label: I would be willing to contribute to implementing this feature
-]]>

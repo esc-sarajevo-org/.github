@@ -1,4 +1,4 @@
-<![CDATA[# Getting Support
+# Getting Support
 
 Need help with an ESC project? Here's how to get the support you need.
 
@@ -132,4 +132,3 @@ If you receive help and later solve a problem:
 ---
 
 *Can't find what you need? Open an issue or reach out - we're here to help!*
-]]>

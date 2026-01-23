@@ -1,4 +1,4 @@
-<![CDATA[blank_issues_enabled: true
+blank_issues_enabled: true
 contact_links:
   - name: 💬 Community Chat
     url: https://steleks.ba
@@ -9,4 +9,3 @@ contact_links:
   - name: 🔒 Security Issues
     url: https://github.com/esc-sarajevo-org/.github/blob/main/SECURITY.md
     about: For security vulnerabilities, please follow our security policy
-]]>

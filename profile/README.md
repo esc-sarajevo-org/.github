@@ -1,4 +1,4 @@
-<![CDATA[<div align="center">
+<div align="center">
 
 # ⚡ STELEKS Embedded Systems Club
 
@@ -95,4 +95,3 @@ We're grateful to work with organizations that support student engineering:
 *"From students, for students, we're building tomorrow's engineers today."*
 
 </div>
-]]>

@@ -1,4 +1,4 @@
-<![CDATA[# Stale issue/PR management
+# Stale issue/PR management
 name: Stale
 
 on:
@@ -69,4 +69,3 @@ jobs:
           
           # Only process a limited number to avoid rate limits
           operations-per-run: 30
-]]>

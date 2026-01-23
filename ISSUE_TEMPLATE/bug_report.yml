@@ -1,4 +1,4 @@
-<![CDATA[name: 🐛 Bug Report
+name: 🐛 Bug Report
 description: Report a bug or unexpected behavior
 title: "[Bug]: "
 labels: ["bug", "needs-triage"]
@@ -85,4 +85,3 @@ body:
           required: true
         - label: I have read the project documentation
           required: true
-]]>
