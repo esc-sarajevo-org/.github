@@ -1,0 +1,12 @@
+<![CDATA[blank_issues_enabled: true
+contact_links:
+  - name: 💬 Community Chat
+    url: https://steleks.ba
+    about: Join our community chat for quick questions and discussions
+  - name: 📖 Documentation
+    url: https://github.com/esc-sarajevo-org/.github/blob/main/SUPPORT.md
+    about: Read our support guide before opening an issue
+  - name: 🔒 Security Issues
+    url: https://github.com/esc-sarajevo-org/.github/blob/main/SECURITY.md
+    about: For security vulnerabilities, please follow our security policy
+]]>

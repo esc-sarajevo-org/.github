@@ -1,0 +1,96 @@
+<![CDATA[# Organization-wide GitHub labels
+# Can be synced across repositories using github-label-sync or similar tools
+
+# Type labels
+- name: bug
+  color: "d73a4a"
+  description: "Something isn't working"
+
+- name: enhancement
+  color: "a2eeef"
+  description: "New feature or request"
+
+- name: documentation
+  color: "0075ca"
+  description: "Improvements or additions to documentation"
+
+- name: question
+  color: "d876e3"
+  description: "Further information is requested"
+
+# Priority labels
+- name: "priority: critical"
+  color: "b60205"
+  description: "Must be fixed ASAP"
+
+- name: "priority: high"
+  color: "d93f0b"
+  description: "Should be addressed soon"
+
+- name: "priority: medium"
+  color: "fbca04"
+  description: "Normal priority"
+
+- name: "priority: low"
+  color: "0e8a16"
+  description: "Nice to have, can wait"
+
+# Status labels
+- name: needs-triage
+  color: "ededed"
+  description: "Needs review by maintainers"
+
+- name: in-progress
+  color: "7057ff"
+  description: "Currently being worked on"
+
+- name: blocked
+  color: "b60205"
+  description: "Blocked by external dependency"
+
+- name: "help wanted"
+  color: "008672"
+  description: "Extra attention is needed"
+
+- name: "good first issue"
+  color: "7057ff"
+  description: "Good for newcomers"
+
+# Category labels
+- name: hardware
+  color: "1d76db"
+  description: "Hardware-related issue"
+
+- name: firmware
+  color: "0052cc"
+  description: "Firmware/embedded software issue"
+
+- name: software
+  color: "5319e7"
+  description: "Software/tooling issue"
+
+- name: "3d-printing"
+  color: "f9d0c4"
+  description: "3D printing related"
+
+# Special labels
+- name: security
+  color: "d73a4a"
+  description: "Security-related issue"
+
+- name: pinned
+  color: "006b75"
+  description: "Important, won't auto-close"
+
+- name: duplicate
+  color: "cfd3d7"
+  description: "This issue or PR already exists"
+
+- name: wontfix
+  color: "ffffff"
+  description: "This will not be worked on"
+
+- name: stale
+  color: "ededed"
+  description: "No recent activity"
+]]>

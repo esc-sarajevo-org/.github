@@ -1,0 +1,72 @@
+<![CDATA[# Stale issue/PR management
+name: Stale
+
+on:
+  schedule:
+    # Run every day at midnight UTC
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+          
+          # Issue settings
+          stale-issue-message: |
+            👋 This issue has been automatically marked as stale because it has not had recent activity.
+            
+            It will be closed in 30 days if no further activity occurs.
+            
+            If this issue is still relevant:
+            - Comment with an update
+            - Add the `pinned` label to prevent auto-closing
+            
+            Thank you for your contributions to ESC! 🙏
+          
+          close-issue-message: |
+            🔒 This issue has been automatically closed due to inactivity.
+            
+            If the issue persists, feel free to open a new issue with updated information.
+            
+            Thank you for your understanding!
+          
+          stale-issue-label: stale
+          days-before-issue-stale: 60
+          days-before-issue-close: 30
+          exempt-issue-labels: 'pinned,security,in-progress'
+          
+          # PR settings
+          stale-pr-message: |
+            👋 This pull request has been automatically marked as stale because it has not had recent activity.
+            
+            It will be closed in 14 days if no further activity occurs.
+            
+            If you're still working on this:
+            - Push new commits or rebase
+            - Comment with a status update
+            
+            We appreciate your contribution! 🙏
+          
+          close-pr-message: |
+            🔒 This pull request has been automatically closed due to inactivity.
+            
+            If you'd like to continue working on this, feel free to reopen or create a new PR.
+            
+            Thank you for your contributions to ESC!
+          
+          stale-pr-label: stale
+          days-before-pr-stale: 30
+          days-before-pr-close: 14
+          exempt-pr-labels: 'pinned,work-in-progress'
+          
+          # Only process a limited number to avoid rate limits
+          operations-per-run: 30
+]]>

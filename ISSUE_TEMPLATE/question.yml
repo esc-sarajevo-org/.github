@@ -1,0 +1,50 @@
+<![CDATA[name: ❓ Question
+description: Ask a question about a project
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have a question? We're happy to help! Please provide as much context as possible.
+        
+        **Note:** For general embedded systems questions not related to ESC projects, consider asking on Stack Overflow or in our community chat.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your Question
+      description: What would you like to know?
+      placeholder: I'm wondering how to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What are you trying to accomplish? What have you already tried?
+      placeholder: |
+        I'm working on...
+        I've already tried...
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment (if relevant)
+      description: Provide details about your setup if your question is technical.
+      placeholder: |
+        - Hardware: 
+        - OS: 
+        - Tools:
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched existing issues and documentation
+          required: true
+        - label: I have read the SUPPORT.md file
+          required: true
+]]>
