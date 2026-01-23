@@ -57,10 +57,10 @@ We operate out of two dedicated rooms at ETF Sarajevo, equipped with:
 ## 🚀 Getting Involved
 
 ### For ETF Students
-The best way to join is to simply show up! We welcome students of all skill levels. Check our [CONTRIBUTING guide](https://github.com/esc-sarajevo-org/.github/blob/main/CONTRIBUTING.md) for more details on how to get started.
+The best way to join is to simply show up! We welcome students of all skill levels. Check our [CONTRIBUTING guide](https://github.com/steleks-esc-sarajevo/.github/blob/main/CONTRIBUTING.md) for more details on how to get started.
 
 ### For External Contributors
-We maintain several open-source projects and welcome contributions from the wider community. Browse our [repositories](https://github.com/orgs/esc-sarajevo-org/repositories) to find something interesting, or reach out if you'd like to collaborate.
+We maintain several open-source projects and welcome contributions from the wider community. Browse our [repositories](https://github.com/orgs/steleks-esc-sarajevo/repositories) to find something interesting, or reach out if you'd like to collaborate.
 
 ### For Companies & Sponsors
 We're always looking for partners who share our passion for engineering education. Whether it's sponsoring equipment, mentoring students, or collaborating on projects -> [let's talk](#-contact).
@@ -84,7 +84,7 @@ We're grateful to work with organizations that support student engineering:
 
 - **Location:** Faculty of Electrical Engineering, University of Sarajevo
 - **Organization:** [STELEKS](https://steleks.ba)
-- **GitHub:** [@esc-sarajevo-org](https://github.com/esc-sarajevo-org)
+- **GitHub:** [@steleks-esc-sarajevo](https://github.com/steleks-esc-sarajevo)
 
 ---
 

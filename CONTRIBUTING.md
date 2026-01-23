@@ -30,7 +30,7 @@ We welcome contributions from anyone interested in embedded systems, electronics
 
 **Getting Started:**
 
-1. Browse our [public repositories](https://github.com/orgs/esc-sarajevo-org/repositories)
+1. Browse our [public repositories](https://github.com/orgs/steleks-esc-sarajevo/repositories)
 2. Look for issues labeled `good first issue` or `help wanted`
 3. Fork the repository and create your contribution
 4. Submit a pull request following our guidelines below
