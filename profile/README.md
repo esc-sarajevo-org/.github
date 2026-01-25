@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ STELEKS Embedded Systems Club
+# STELEKS Embedded Systems Club
 
 **Faculty of Electrical Engineering • University of Sarajevo**
 
@@ -14,11 +14,11 @@
 
 </div>
 
-## 👋 Welcome
+## Welcome
 
 We are the **Embedded Systems Club (ESC)**, a student-led technical club operating within [STELEKS](https://steleks.ba) at the Faculty of Electrical Engineering (ETF), University of Sarajevo. Our mission is to bridge the gap between academic learning and real-world engineering by providing hands-on experience with embedded systems, electronics, and robotics.
 
-## 🤖 What We Do
+## What We Do
 
 ### Projects & Development
 - **Robotics** - From concept to creation, including our flagship [Robby Megabyte](#-robby-megabyte) humanoid robot
@@ -31,7 +31,7 @@ We are the **Embedded Systems Club (ESC)**, a student-led technical club operati
 - **Mentorship** - Experienced members and alumni guide newcomers through their first projects
 - **Industry Connections** - Real-world project experience through partnerships and collaborations
 
-## 🎸 Robby Megabyte
+## Robby Megabyte
 
 <div align="center">
 
@@ -43,7 +43,7 @@ Between 2018–2020, we designed and built **Robby Megabyte** in collaboration w
 
 > The project brought together mechanical design, embedded control systems, and creative engineering - all developed by students in our club.
 
-## 🛠️ Our Space & Equipment
+## Our Space & Equipment
 
 We operate out of two dedicated rooms at ETF Sarajevo, equipped with:
 
@@ -54,7 +54,7 @@ We operate out of two dedicated rooms at ETF Sarajevo, equipped with:
 | **Prototyping** | Soldering stations, hand tools, electronics components |
 | **Computing** | Development boards, microcontrollers, sensors |
 
-## 🚀 Getting Involved
+## Getting Involved
 
 ### For ETF Students
 The best way to join is to simply show up! We welcome students of all skill levels. Check our [CONTRIBUTING guide](https://github.com/steleks-esc-sarajevo/.github/blob/main/CONTRIBUTING.md) for more details on how to get started.
@@ -65,22 +65,25 @@ We maintain several open-source projects and welcome contributions from the wide
 ### For Companies & Sponsors
 We're always looking for partners who share our passion for engineering education. Whether it's sponsoring equipment, mentoring students, or collaborating on projects -> [let's talk](#-contact).
 
-## 📂 Our Repositories
+## Our Repositories
 
 | Repository | Description |
 |------------|-------------|
-| 🏗️ **Project Templates** | Starter templates for embedded projects |
-| 📚 **Workshop Materials** | Resources from our educational sessions |
-| 🤖 **Club Projects** | Active and archived project repositories |
-| 🔧 **Tools & Utilities** | Internal tools and helper scripts |
+| **Project Templates** | Starter templates for embedded projects |
+| **Workshop Materials** | Resources from our educational sessions |
+| **Club Projects** | Active and archived project repositories |
+| **Tools & Utilities** | Internal tools and helper scripts |
+| **Resources** | Other learning resources for embedded development |
 
-## 🤝 Partners & Collaborations
+## Partners & Collaborations
 
 We're grateful to work with organizations that support student engineering:
 
 - **ETF Sarajevo** - Our home institution providing space and academic support
 
-## 📫 Contact
+Feel free to contact us if you wish to collaborate with us!
+
+## Contact
 
 - **Location:** Faculty of Electrical Engineering, University of Sarajevo
 - **Organization:** [STELEKS](https://steleks.ba)
